@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="TechVibe Store - considered technology, delivered across Pakistan.">
+    <title>TechVibe Store | Modern technology, made simple</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="announcement">Free delivery on orders above Rs. 5,000 <span>Pakistan-wide</span></div>
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="brand" href="./"><span class="brand-mark">T</span><span>TechVibe<span class="brand-dot">.</span></span></a>
+            <div class="nav-links"><a href="#catalog">Shop</a><a href="#categories">Categories</a><a href="#why-us">Why TechVibe</a></div>
+            <div class="nav-actions"><label class="nav-search"><span>⌕</span><input id="search-input" type="search" placeholder="Search tech" aria-label="Search products"></label><button class="header-icon" id="wishlist-button" type="button" aria-label="Open wishlist">♡ <span id="wishlist-count">0</span></button>
+                <button class="header-icon" id="cart-button" type="button" aria-label="Open cart">Bag <span id="cart-count">0</span></button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-copy">
+                <p class="eyebrow">The tech edit / Pakistan-wide</p>
+                <h1>Upgrade<br><em>your everyday.</em></h1>
+                <p class="hero-text">Original picks across watches, phones, laptops, and the accessories that keep them moving.</p><a class="primary-button" href="#catalog">Shop the collection <span>↘</span></a></div>
+            <div class="hero-art"><span class="hero-label">TECH / 01</span>
+                <div class="hero-orbit orbit-one"></div>
+                <div class="hero-orbit orbit-two"></div>
+                <div class="hero-device">T<span>V</span></div>
+                <div class="hero-caption"><strong>Sharp tools.<br>Better days.</strong><span>Scroll to browse <b>↓</b></span></div>
+            </div>
+        </section>
+
+        <section class="filter-panel" id="categories">
+            <div class="container">
+                <div class="filter-row">
+                    <p class="filter-label">Browse collection</p>
+                    <div class="category-tabs" id="category-tabs"></div>
+                </div>
+                <div class="filter-row brand-filter-row">
+                    <p class="filter-label">Shop by brand</p>
+                    <div class="brand-pills" id="brand-pills"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog container" id="catalog">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">The current edit</p>
+                    <h2>Find your next essential.</h2>
+                </div>
+                <div class="catalog-tools"><select id="sort-select" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="price-low">Price: Low to High</option><option value="price-high">Price: High to Low</option><option value="rating">Rating</option></select></div>
+            </div>
+            <div class="catalog-manager">
+                <div><strong>Catalog manager</strong><span>Add, edit, update, or remove products from this browser.</span></div><button class="secondary-button" id="add-product-button" type="button">+ Add product</button></div>
+            <div class="results-meta"><span id="results-count">Loading the collection...</span><span id="active-filter"></span></div>
+            <div class="product-grid" id="product-grid" aria-live="polite"></div>
+            <div class="empty-state" id="empty-state" hidden>
+                <h3 id="empty-title">No products found.</h3>
+                <p id="empty-message">Try a different search or browse the full collection.</p><button class="secondary-button" id="clear-filters" type="button">Clear filters</button></div>
+        </section>
+
+        <section class="why-us" id="why-us">
+            <div class="container why-inner">
+                <div>
+                    <p class="eyebrow">The TechVibe standard</p>
+                    <h2>Less scrolling.<br>Better choosing.</h2>
+                </div>
+                <div class="promise-grid">
+                    <article><span>01</span>
+                        <h3>Curated, not crowded</h3>
+                        <p>Only products we would actually put in our own carts.</p>
+                    </article>
+                    <article><span>02</span>
+                        <h3>Prices in plain sight</h3>
+                        <p>Transparent PKR pricing, with no checkout surprises.</p>
+                    </article>
+                    <article><span>03</span>
+                        <h3>Ready when you are</h3>
+                        <p>Fast dispatch and careful packaging across Pakistan.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-inner"><a class="brand" href="./"><span class="brand-mark">T</span><span>TechVibe<span class="brand-dot">.</span></span></a>
+            <p>Modern tech, made simple.</p><span>TechVibe Store</span></div>
+    </footer>
+    <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+        <div class="drawer-head">
+            <div>
+                <p class="eyebrow">Your selection</p>
+                <h2>Your cart</h2>
+            </div><button class="close-button" id="close-cart" type="button" aria-label="Close cart">×</button></div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-empty" id="cart-empty"><span>♡</span>
+            <p>Your cart is ready for something good.</p>
+        </div>
+        <div class="cart-footer">
+            <div><span>Subtotal</span><strong id="cart-subtotal">Rs. 0</strong></div>
+            <div><span>Tax (5%)</span><strong id="cart-tax">Rs. 0</strong></div>
+            <div class="cart-total"><span>Total</span><strong id="cart-total">Rs. 0</strong></div>
+            <button class="primary-button checkout-trigger" id="checkout-button" type="button">Proceed to checkout <span>↗</span></button>
+        </div>
+    </aside>
+    <div class="modal-backdrop" id="modal-backdrop" hidden></div>
+    <dialog class="product-modal" id="product-modal"><button class="modal-close" data-close-modal type="button" aria-label="Close product details">×</button>
+        <div id="product-modal-content"></div>
+    </dialog>
+    <dialog class="checkout-modal" id="checkout-modal"><button class="modal-close" data-close-modal type="button" aria-label="Close checkout">×</button>
+        <div class="checkout-layout">
+            <div>
+                <p class="eyebrow">Almost yours</p>
+                <h2>Complete your order.</h2>
+                <form id="checkout-form"><label>Full name<input name="name" required placeholder="Your name"></label><label>Phone number<input name="phone" required type="tel" pattern="03[0-9]{2}[ -]?[0-9]{7}" placeholder="03XX XXXXXXX"></label><label>Shipping address<textarea name="address" required rows="3" placeholder="House, street, city"></textarea></label><label>Payment method<select name="payment" id="payment-method" required><option value="">Select a payment method</option><option>Cash on delivery</option><option>Bank transfer</option><option>Card on delivery</option></select></label>
+                    <div id="payment-details" class="payment-details" aria-live="polite"></div>
+                    <button class="primary-button" type="submit">Place order <span>↗</span></button>
+                </form>
+            </div>
+            <div class="order-summary">
+                <p class="eyebrow">Order summary</p>
+                <div id="checkout-summary"></div><strong id="checkout-total">Rs. 0</strong></div>
+        </div>
+    </dialog>
+    <dialog class="editor-modal" id="product-editor-modal"><button class="modal-close" data-close-modal type="button" aria-label="Close product editor">×</button>
+        <p class="eyebrow">Catalog manager</p>
+        <h2 id="product-editor-title">Add a product</h2>
+        <form id="product-editor-form"><input name="id" type="hidden"><label>Product name<input name="name" required placeholder="e.g. Apple iPhone 16 Pro Max"></label>
+            <div class="editor-grid"><label>Brand<input name="brand" required placeholder="Apple"></label><label>Category<select name="category" required><option>Smartwatches</option><option>Analog Watches</option><option>Mobiles</option><option>Laptops</option><option>Mobile Accessories</option></select></label></div>
+            <div class="editor-grid"><label>Price in PKR<input name="price" required min="1" step="1" type="number" placeholder="99999"></label><label>Rating<input name="rating" required max="5" min="0" step="0.1" type="number" placeholder="4.5"></label></div><label>Image URL<input name="image" required type="url" placeholder="https://..."></label><label>Specifications<textarea name="specs" required rows="4" placeholder="One feature per line"></textarea></label>
+            <div class="editor-actions"><button class="secondary-button" data-close-modal type="button">Cancel</button><button class="primary-button" type="submit">Save product <span>↗</span></button></div>
+        </form>
+    </dialog>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+</body>
+
+</html>

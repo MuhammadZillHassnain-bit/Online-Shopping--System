@@ -1,0 +1,241 @@
+[{
+        "id": "sw-zero-100",
+        "name": "Zero Lifestyle Titan",
+        "brand": "Zero",
+        "category": "Smartwatches",
+        "price": 8999,
+        "rating": 4.6,
+        "image": "https://images.unsplash.com/photo-1544117519-31a4b719223d?auto=format&fit=crop&w=900&q=85",
+        "specs": ["1.96-inch AMOLED display", "Bluetooth calling", "IP68 water resistance", "7-day battery"]
+    },
+    {
+        "id": "sw-zero-101",
+        "name": "Zero Lifestyle Nova",
+        "brand": "Zero",
+        "category": "Smartwatches",
+        "price": 6499,
+        "rating": 4.4,
+        "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=900&q=85",
+        "specs": ["1.69-inch HD display", "Heart-rate monitoring", "100+ sports modes", "Up to 10-day battery"]
+    },
+    {
+        "id": "sw-apple-series9",
+        "name": "Apple Watch Series 9",
+        "brand": "Apple",
+        "category": "Smartwatches",
+        "price": 114999,
+        "rating": 4.8,
+        "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=900&q=85",
+        "specs": ["S9 SiP chip", "45mm aluminium case", "Advanced health sensors", "GPS and cellular ready"]
+    },
+    {
+        "id": "sw-apple-ultra2",
+        "name": "Apple Watch Ultra 2",
+        "brand": "Apple",
+        "category": "Smartwatches",
+        "price": 229999,
+        "rating": 4.9,
+        "image": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=900&q=85",
+        "specs": ["49mm titanium case", "Double tap gesture", "100m water resistance", "Up to 36-hour battery"]
+    },
+    {
+        "id": "sw-samsung-watch6",
+        "name": "Samsung Galaxy Watch6 Classic",
+        "brand": "Samsung",
+        "category": "Smartwatches",
+        "price": 74999,
+        "rating": 4.7,
+        "image": "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?auto=format&fit=crop&w=900&q=85",
+        "specs": ["1.5-inch Super AMOLED", "Rotating bezel", "Sleep coaching", "Wear OS by Google"]
+    },
+    {
+        "id": "aw-rolex-submariner",
+        "name": "Rolex Oyster Perpetual Submariner",
+        "brand": "Rolex",
+        "category": "Analog Watches",
+        "price": 4850000,
+        "rating": 5.0,
+        "image": "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=85",
+        "specs": ["Oystersteel case", "300m water resistance", "Automatic calibre 3230", "Unidirectional bezel"]
+    },
+    {
+        "id": "aw-rolex-datejust",
+        "name": "Rolex Oyster Perpetual Datejust 36",
+        "brand": "Rolex",
+        "category": "Analog Watches",
+        "price": 3990000,
+        "rating": 4.9,
+        "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=85",
+        "specs": ["36mm Oystersteel case", "Date display", "Scratch-resistant sapphire", "Automatic movement"]
+    },
+    {
+        "id": "aw-rado-centrix",
+        "name": "Rado Centrix Automatic",
+        "brand": "Rado",
+        "category": "Analog Watches",
+        "price": 189999,
+        "rating": 4.6,
+        "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=85",
+        "specs": ["Ceramic and stainless steel", "38mm case", "Swiss automatic movement", "Water resistant to 50m"]
+    },
+    {
+        "id": "aw-rado-florence",
+        "name": "Rado Florence Classic",
+        "brand": "Rado",
+        "category": "Analog Watches",
+        "price": 129999,
+        "rating": 4.5,
+        "image": "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=900&q=85",
+        "specs": ["Sapphire crystal", "39mm stainless steel case", "Swiss quartz movement", "Slim classic profile"]
+    },
+    {
+        "id": "m-apple-iphone15",
+        "name": "Apple iPhone 15 Pro",
+        "brand": "Apple",
+        "category": "Mobiles",
+        "price": 349999,
+        "rating": 4.8,
+        "image": "https://images.unsplash.com/photo-1696446701796-da61225697cc?auto=format&fit=crop&w=900&q=85",
+        "specs": ["A17 Pro chip", "48MP main camera", "Titanium design", "USB-C with USB 3"]
+    },
+    {
+        "id": "m-apple-iphone15plus",
+        "name": "Apple iPhone 15 Plus",
+        "brand": "Apple",
+        "category": "Mobiles",
+        "price": 279999,
+        "rating": 4.7,
+        "image": "https://images.unsplash.com/photo-1592286927505-2fdc9d5edc08?auto=format&fit=crop&w=900&q=85",
+        "specs": ["6.7-inch Super Retina XDR", "A16 Bionic chip", "48MP dual camera", "All-day battery life"]
+    },
+    {
+        "id": "m-samsung-s24ultra",
+        "name": "Samsung Galaxy S24 Ultra",
+        "brand": "Samsung",
+        "category": "Mobiles",
+        "price": 424999,
+        "rating": 4.9,
+        "image": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?auto=format&fit=crop&w=900&q=85",
+        "specs": ["6.8-inch QHD+ Dynamic AMOLED 2X", "200MP wide camera", "Built-in S Pen", "Snapdragon 8 Gen 3"]
+    },
+    {
+        "id": "m-samsung-s24plus",
+        "name": "Samsung Galaxy S24+",
+        "brand": "Samsung",
+        "category": "Mobiles",
+        "price": 289999,
+        "rating": 4.7,
+        "image": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?auto=format&fit=crop&w=900&q=85",
+        "specs": ["6.7-inch QHD+ display", "50MP triple camera", "Exynos 2400 processor", "45W fast charging"]
+    },
+    {
+        "id": "l-dell-xps13",
+        "name": "Dell XPS 13",
+        "brand": "Dell",
+        "category": "Laptops",
+        "price": 329999,
+        "rating": 4.7,
+        "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85",
+        "specs": ["13.4-inch FHD+ display", "Intel Core Ultra 7", "16GB LPDDR5x RAM", "512GB SSD"]
+    },
+    {
+        "id": "l-dell-latitude5440",
+        "name": "Dell Latitude 5440",
+        "brand": "Dell",
+        "category": "Laptops",
+        "price": 249999,
+        "rating": 4.5,
+        "image": "https://images.unsplash.com/photo-1484788984921-03950022c9ef?auto=format&fit=crop&w=900&q=85",
+        "specs": ["14-inch FHD display", "Intel Core i5 13th Gen", "16GB DDR4 RAM", "512GB NVMe SSD"]
+    },
+    {
+        "id": "l-hp-spectre14",
+        "name": "HP Spectre x360 14",
+        "brand": "HP",
+        "category": "Laptops",
+        "price": 379999,
+        "rating": 4.8,
+        "image": "https://images.unsplash.com/photo-1517336714739-489689fd1ca8?auto=format&fit=crop&w=900&q=85",
+        "specs": ["14-inch 2.8K OLED touchscreen", "Intel Core Ultra 7", "16GB RAM", "1TB SSD"]
+    },
+    {
+        "id": "l-hp-pavilion15",
+        "name": "HP Pavilion 15",
+        "brand": "HP",
+        "category": "Laptops",
+        "price": 179999,
+        "rating": 4.4,
+        "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=900&q=85",
+        "specs": ["15.6-inch FHD display", "Intel Core i5 13th Gen", "8GB DDR4 RAM", "512GB SSD"]
+    },
+    {
+        "id": "a-xiaomi-cable",
+        "name": "Xiaomi 6A USB-C Data Cable",
+        "brand": "Xiaomi",
+        "category": "Mobile Accessories",
+        "price": 1499,
+        "rating": 4.3,
+        "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=900&q=85",
+        "specs": ["USB-A to USB-C", "6A fast charging", "1 metre length", "Braided outer jacket"]
+    },
+    {
+        "id": "a-xiaomi-adapter",
+        "name": "Xiaomi 33W Fast Charger",
+        "brand": "Xiaomi",
+        "category": "Mobile Accessories",
+        "price": 3999,
+        "rating": 4.6,
+        "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?auto=format&fit=crop&w=900&q=85",
+        "specs": ["33W fast charging", "USB-A output", "Multiple safety protections", "Compact travel design"]
+    },
+    {
+        "id": "a-audionic-airbud550",
+        "name": "Audionic Airbud 550",
+        "brand": "Audionic",
+        "category": "Mobile Accessories",
+        "price": 4999,
+        "rating": 4.4,
+        "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85",
+        "specs": ["Bluetooth 5.3", "Touch controls", "Up to 24-hour playtime", "Low-latency gaming mode"]
+    },
+    {
+        "id": "a-ronin-airbud",
+        "name": "Ronin R-520 Airbuds",
+        "brand": "Ronin",
+        "category": "Mobile Accessories",
+        "price": 4499,
+        "rating": 4.3,
+        "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=900&q=85",
+        "specs": ["Bluetooth 5.0", "Environmental noise cancellation", "20-hour total playtime", "Type-C charging"]
+    },
+    {
+        "id": "a-ronin-cable",
+        "name": "Ronin R-88 Nylon Data Cable",
+        "brand": "Ronin",
+        "category": "Mobile Accessories",
+        "price": 999,
+        "rating": 4.2,
+        "image": "https://images.unsplash.com/photo-1551721434-8b94ddff0e6d?auto=format&fit=crop&w=900&q=85",
+        "specs": ["USB-A to USB-C", "2.4A charging", "1.2 metre cable", "Reinforced connectors"]
+    },
+    {
+        "id": "a-ronin-powerbank",
+        "name": "Ronin R-95 Power Bank",
+        "brand": "Ronin",
+        "category": "Mobile Accessories",
+        "price": 4999,
+        "rating": 4.5,
+        "image": "https://images.unsplash.com/photo-1609592424966-3f2d8a8d4be7?auto=format&fit=crop&w=900&q=85",
+        "specs": ["20,000mAh capacity", "22.5W fast charging", "Dual USB outputs", "LED power indicator"]
+    },
+    {
+        "id": "a-ronin-adapter",
+        "name": "Ronin R-70 GaN Adapter",
+        "brand": "Ronin",
+        "category": "Mobile Accessories",
+        "price": 3499,
+        "rating": 4.4,
+        "image": "https://images.unsplash.com/photo-1622445275576-721325763afe?auto=format&fit=crop&w=900&q=85",
+        "specs": ["20W USB-C PD", "GaN compact build", "Universal voltage", "Over-current protection"]
+    }
+]
